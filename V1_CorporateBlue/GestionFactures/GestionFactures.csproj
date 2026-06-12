@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>GestionFactures</AssemblyName>
+    <RootNamespace>GestionFactures</RootNamespace>
+    <ApplicationIcon></ApplicationIcon>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Platforms>AnyCPU</Platforms>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Company>MIAGE Casa</Company>
+    <Product>Gestion des Factures V1</Product>
+    <Copyright>Copyright © 2025</Copyright>
+  </PropertyGroup>
+
+</Project>

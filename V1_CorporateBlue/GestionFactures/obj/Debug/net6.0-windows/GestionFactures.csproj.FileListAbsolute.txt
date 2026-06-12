@@ -1,0 +1,14 @@
+C:\Users\HP\Documents\FactureApp\V1_CorporateBlue\GestionFactures\bin\Debug\net6.0-windows\GestionFactures.exe
+C:\Users\HP\Documents\FactureApp\V1_CorporateBlue\GestionFactures\bin\Debug\net6.0-windows\GestionFactures.deps.json
+C:\Users\HP\Documents\FactureApp\V1_CorporateBlue\GestionFactures\bin\Debug\net6.0-windows\GestionFactures.runtimeconfig.json
+C:\Users\HP\Documents\FactureApp\V1_CorporateBlue\GestionFactures\bin\Debug\net6.0-windows\GestionFactures.dll
+C:\Users\HP\Documents\FactureApp\V1_CorporateBlue\GestionFactures\bin\Debug\net6.0-windows\GestionFactures.pdb
+C:\Users\HP\Documents\FactureApp\V1_CorporateBlue\GestionFactures\obj\Debug\net6.0-windows\GestionFactures.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Documents\FactureApp\V1_CorporateBlue\GestionFactures\obj\Debug\net6.0-windows\GestionFactures.AssemblyInfoInputs.cache
+C:\Users\HP\Documents\FactureApp\V1_CorporateBlue\GestionFactures\obj\Debug\net6.0-windows\GestionFactures.AssemblyInfo.cs
+C:\Users\HP\Documents\FactureApp\V1_CorporateBlue\GestionFactures\obj\Debug\net6.0-windows\GestionFactures.csproj.CoreCompileInputs.cache
+C:\Users\HP\Documents\FactureApp\V1_CorporateBlue\GestionFactures\obj\Debug\net6.0-windows\GestionFactures.dll
+C:\Users\HP\Documents\FactureApp\V1_CorporateBlue\GestionFactures\obj\Debug\net6.0-windows\refint\GestionFactures.dll
+C:\Users\HP\Documents\FactureApp\V1_CorporateBlue\GestionFactures\obj\Debug\net6.0-windows\GestionFactures.pdb
+C:\Users\HP\Documents\FactureApp\V1_CorporateBlue\GestionFactures\obj\Debug\net6.0-windows\GestionFactures.genruntimeconfig.cache
+C:\Users\HP\Documents\FactureApp\V1_CorporateBlue\GestionFactures\obj\Debug\net6.0-windows\ref\GestionFactures.dll
